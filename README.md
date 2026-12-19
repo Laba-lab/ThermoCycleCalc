@@ -46,16 +46,25 @@ Enter a few known state values, and the program solves every point of the cycle,
 - Built-in unit converter with tooltips (Tools > Unit converter, Ctrl+U): pressure, temperature, volume, mass, mass flow, volumetric flow, energy, power, specific energy, specific heat/entropy and density.
 
 ---
+## Download (Windows)
 
-## Installation
+No Python installation is needed.
+
+1. Open the [Releases page](https://github.com/Laba-lab/ThermoCycleCalc/releases/latest).
+2. Download `ThermoCycleCalc.exe` under **Assets**.
+3. Run it.
+
+Windows SmartScreen may warn about an unsigned program. This is normal for new, unsigned software. Choose **More info -> Run anyway**.
+
+## Installation Linux and MacOS
 
 Requirements: Python 3.9 or newer.
 
 1. Clone the repository (or download it as a ZIP file):
 
-git clone https://github.com/YOUR-USERNAME/ThermoCycleCalc.git
+git clone https://github.com/Laba-lab/ThermoCycleCalc.git
 
-cd ThermoCycleCalc
+cd ThermoCycleCalc v1.6
 
 2. Install the dependencies:
 
@@ -155,11 +164,22 @@ Net work 0.5227 kJ, heat input 0.9257 kJ, thermal efficiency 56.47 % (equal to 1
 ## Project structure
 
 ThermoCycleCalc/
-├── ThermoCycleCalc_v1.6.py main program (single file)
-├── requirements.txt
-├── README.md
-└── LICENSE optional
 
+|-- ThermoCycleCalc_v1.6.py
+
+|-- build_exe.py
+
+|-- requirements.txt
+
+|-- README.md
+
+|-- LICENSE
+
+|-- .gitignore
+
+|-- docs/
+
+`-- .github/workflows/build.yml
 
 ---
 
