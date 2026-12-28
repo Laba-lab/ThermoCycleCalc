@@ -2,6 +2,9 @@
 
 **Thermodynamic cycles calculator** for ideal gases, with a graphical interface (Tkinter) and gas properties from [PYroMat](http://www.pyromat.org/).
 
+Part of the ThermoCalc family of thermodynamic calculators by Josip Labetic: process calculator, ideal-gas cycles, Rankine and refrigeration. A browser version of this calculator is in the ThermoCalc web app: https://thermocalc-lab.streamlit.app
+
+
 Enter a few known state values, and the program solves every point of the cycle, calculates work, heat, efficiency and power, and draws the p-V and T-s diagrams.
 
 > Companion to ThermoCalc (single thermodynamic process calculator). Same look and feel.
